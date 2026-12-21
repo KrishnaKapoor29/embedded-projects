@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 255" width="1100" height="255">
+<rect width="1100" height="255" rx="20" fill="#103730"/>
+<g font-family="monospace" fill="#96e5c7" font-size="18"><text x="48" y="58">KRISHNA KAPOOR   /   NUCLEO-F446RE</text>
+<text x="48" y="137" fill="#f7f7ef" font-size="61" font-family="Arial,sans-serif" font-weight="bold">Embedded Projects</text>
+<text x="48" y="202">01  GPIO    /    17  FreeRTOS    /    30  CONTROL + DAQ</text></g>
+<g stroke="#3d6d62" fill="none"><path d="M706 36v180"/><path d="M742 36v180"/><path d="M778 36v180"/><path d="M814 36v180"/><path d="M850 36v180"/><path d="M886 36v180"/><path d="M922 36v180"/><path d="M958 36v180"/><path d="M994 36v180"/><path d="M1030 36v180"/><path d="M706 36h324"/><path d="M706 72h324"/><path d="M706 108h324"/><path d="M706 144h324"/><path d="M706 180h324"/><path d="M706 216h324"/></g>
+<path d="M706 144h36V72h72v72h72V72h72v72h72" fill="none" stroke="#ff7844" stroke-width="5"/>
+<path d="M706 190q36 -70 72 0t72 0t72 0t72 0l36 -30" fill="none" stroke="#96e5c7" stroke-width="3"/></svg>
