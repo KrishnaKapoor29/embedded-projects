@@ -1,0 +1,23 @@
+name: Firmware and tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          persist-credentials: false
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends gcc-arm-none-eabi libnewlib-arm-none-eabi
+          python3 -m compileall -q projects
+          python3 build.py
+          python3 projects/20-bootloader-and-firmware-updater/update.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: f446-images
+          path: build/*/app.*
+
